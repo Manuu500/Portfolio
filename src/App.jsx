@@ -8,6 +8,11 @@ const user = {
   imageSize: 300,
 };
 
+const aboutText = {
+	content: `Soy desarrollador de software con formación en Desarrollo de Aplicaciones Web (DAW) y Campus 42. Me interesa el desarrollo web y la creación de soluciones de software, combinando diseño, funcionalidad y programación.
+			Cuento con conocimientos de desarrollo frontend y backend, así como de programación en C, estructuras de datos y resolución de problemas. Me gusta aprender nuevas tecnologías, afrontar retos técnicos y desarrollar proyectos que me permitan seguir creciendo profesionalmente.`,
+}
+
 function App() {
   return (
     <>
@@ -20,11 +25,31 @@ function App() {
 			<section className="presentation">
 				<div className='pres_content'>
 					<div className='pres-item'>
-						<h2 className="pres-font">Hi, I'm Manuel</h2>
+						<h2 className="title-font">Hi, I'm Manuel</h2>
 						<div style={{marginTop: '24px'}}>Full-Stack Developer | Software Developer</div>
 						<div className='button'>
-							<button className='button-item'>About me</button>
-							<button className='button-item'>View my work</button>
+							<button
+								className="button-item"
+								onClick={() =>
+									document.getElementById('about')?.scrollIntoView({
+										behavior: 'smooth',
+										block: 'start',
+								})
+								}
+							>
+								About me
+							</button>
+							<button
+								className="button-item"
+								onClick={() =>
+									document.getElementById('about')?.scrollIntoView({
+										behavior: 'smooth',
+										block: 'start',
+								})
+								}
+							>
+								View my work
+							</button>
 						</div>
 					</div>
 					<div className='pres-item'>
@@ -40,6 +65,15 @@ function App() {
 					</div>
 				</div>
 				{/* <h2>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugiat exercitationem harum ipsum id ad facilis vel ducimus officia ab itaque nihil quas consectetur porro, eveniet quasi sunt hic commodi beatae.</h2> */}
+			</section>
+			<section id="about" className="about">
+				<h2 className='title-font'>About me</h2>
+					<div className="about-text">
+						<p className="about-text-item">{aboutText.content}</p>
+					</div>
+			</section>
+			<section id="work" className="work">
+				<h2 className='title-font'>My projects</h2>
 			</section>
 		</main>
     </>

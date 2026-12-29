@@ -12,7 +12,15 @@ body {
   font-family: 'MiFuente', sans-serif;
 }
 
-/*---*/
+html {
+  scroll-behavior: smooth;
+}
+
+.title-font {
+  font-size: 60px;
+}
+
+/*SECCIÓN PRESENTACIÓN*/
 
 .header {
   padding-top: 16px;
@@ -42,10 +50,7 @@ body {
   flex: 1;
 }
 
-.pres-font {
-  font-size: 60px;
-}
-
+/*---*/
 
 /*IMAGEN DE PRESENTACIÓN*/
 
@@ -75,4 +80,47 @@ button:hover {
   background-color: #C49AFF;
   transform: translateY(-2px);
   cursor: pointer;
+}
+
+/*SECCIÓN ABOUT ME*/
+
+.about {
+  display: grid;
+  grid-template-columns: minmax(170px, 0.75fr) minmax(0, 1.25fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 72px);
+  width: 100%;
+  max-width: 1000px;
+  min-height: 80vh;
+  margin-inline: auto;
+  padding: 80px 32px;
+  box-sizing: border-box;
+}
+
+.about-text {
+  max-width: 540px;
+  min-width: 0;
+}
+
+.about-text-item {
+  white-space: pre-line;
+  line-height: 1.8;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .about {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    min-height: auto;
+    padding: 64px 24px;
+  }
+}
+
+/*---*/
+
+/* SECCIÓN PROYECTOS */
+
+.work {
+  padding-top:200px;
 }

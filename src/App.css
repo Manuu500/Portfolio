@@ -116,17 +116,6 @@ button:hover {
     padding: 64px 24px;
   }
 
-  .work {
-  grid-template-columns: 1fr;
-  padding: 64px 24px;
-
-  .work-title {
-  grid-column: 1;
-  padding-top: 0;
-  }
-}
-
-
 }
 
 /*---*/
@@ -141,5 +130,43 @@ button:hover {
 }
 
 .work-title {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(180px, 0.75fr) minmax(0, 1.25fr);
+  align-items: center;
+  gap: clamp(16px, 3vw, 32px);
+  padding: 60px 24px;
+  border: 1px solid #d8d2c9;
+  border-radius: 12px;
+  background: #fff;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.work-list {
+  display: grid;
+  padding-top: 60px;
+  gap: 20px;
+}
+
+.work-name {
+  font-size: 26px;
+  margin: 0;
+}
+
+.work-description {
+  margin: 0;
+  color: #6b6375;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .work {
+    padding: 64px 24px;
+  }
+
+  .work-title {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
 }

@@ -42,7 +42,7 @@ function App() {
 							<button
 								className="button-item"
 								onClick={() =>
-									document.getElementById('about')?.scrollIntoView({
+									document.getElementById('work')?.scrollIntoView({
 										behavior: 'smooth',
 										block: 'start',
 								})
@@ -75,13 +75,22 @@ function App() {
 				<h2 className='title-font'>My projects</h2>
 				<div className="work-list">
 					<div className="work-title">
-						<div>- Minishell</div>
+						<div className="work-name">- Minishell</div>
+						<p className="work-description">
+							Minishell es una shell Unix desarrollada íntegramente en C como parte del programa de Campus 42, inspirada en el funcionamiento de Bash. Implementa ejecución de comandos, tuberías (pipes), redirecciones, variables de entorno, comandos integrados y gestión de señales y procesos.
+						</p>
 					</div>
 					<div className="work-title">
-						<div>- Museo Arte Pictórico</div>
+						<div className="work-name">- Museo Arte Pictórico</div>
+						<p className="work-description">
+							Museo Arte Pictórico es una aplicación web desarrollada con PHP y Laravel que permite gestionar un museo de arte, incluyendo su catálogo de obras, exposiciones y usuarios. Incorpora funcionalidades de gestión y compra de entradas, con una interfaz desarrollada mediante Bootstrap.
+						</p>
 					</div>
 					<div className="work-title">
-						<div>- Ristorante Luna Dellarosa</div>
+						<div className="work-name">- Restaurante LunaDellarosa</div>
+						<p className="work-description">
+							una Dellarosa es una aplicación web desarrollada con PHP y Laravel, utilizando Bootstrap para la interfaz, centrada en la presencia digital de un restaurante italiano. El proyecto integra el desarrollo frontend y backend para ofrecer una experiencia web funcional y visualmente atractiva.
+						</p>
 					</div>
 				</div>
 			</section>

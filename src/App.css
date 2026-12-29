@@ -1,0 +1,78 @@
+
+/*FUENTE DE LETRA*/
+
+@font-face {
+  font-family: 'MiFuente';
+  src: url('./assets/fonts/JetBrainsMono-Regular.ttf') format('truetype');  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: 'MiFuente', sans-serif;
+}
+
+/*---*/
+
+.header {
+  padding-top: 16px;
+  padding-bottom: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.presentation {
+  display: flex;
+  justify-content: center; /* Centrado horizontal */
+  align-items: center;    /* Centrado vertical */
+  min-height: 80vh;      /* Altura de toda la pantalla */
+
+  grid-template-columns: repeat(1, 2fr);
+}
+
+.pres_content {
+  display: flex;
+  width: 100%;
+  padding-left: 90px;
+  align-items: center;
+}
+
+.pres-item {
+  flex: 1;
+}
+
+.pres-font {
+  font-size: 60px;
+}
+
+
+/*IMAGEN DE PRESENTACIÓN*/
+
+.avatar {
+  border-radius:37px;
+  object-fit: cover;
+}
+
+/*---*/
+
+.button {
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+  display: flex;
+  gap: 60px;
+}
+
+.button-item {
+  font-size: 20px;
+  padding: 12px 24px;
+  border-radius: 16px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #C49AFF;
+  transform: translateY(-2px);
+  cursor: pointer;
+}

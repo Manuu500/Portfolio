@@ -64,7 +64,6 @@ function App() {
 						/>
 					</div>
 				</div>
-				{/* <h2>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugiat exercitationem harum ipsum id ad facilis vel ducimus officia ab itaque nihil quas consectetur porro, eveniet quasi sunt hic commodi beatae.</h2> */}
 			</section>
 			<section id="about" className="about">
 				<h2 className='title-font'>About me</h2>
@@ -74,6 +73,17 @@ function App() {
 			</section>
 			<section id="work" className="work">
 				<h2 className='title-font'>My projects</h2>
+				<div className="work-list">
+					<div className="work-title">
+						<div>- Minishell</div>
+					</div>
+					<div className="work-title">
+						<div>- Museo Arte Pictórico</div>
+					</div>
+					<div className="work-title">
+						<div>- Ristorante Luna Dellarosa</div>
+					</div>
+				</div>
 			</section>
 		</main>
     </>

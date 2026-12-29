@@ -115,6 +115,18 @@ button:hover {
     min-height: auto;
     padding: 64px 24px;
   }
+
+  .work {
+  grid-template-columns: 1fr;
+  padding: 64px 24px;
+
+  .work-title {
+  grid-column: 1;
+  padding-top: 0;
+  }
+}
+
+
 }
 
 /*---*/
@@ -122,5 +134,12 @@ button:hover {
 /* SECCIÓN PROYECTOS */
 
 .work {
-  padding-top:200px;
+  width: 100%;
+  max-width: 1000px;
+  margin-inline: auto;
+  padding-top: 120px;
+}
+
+.work-title {
+  display: flex;
 }

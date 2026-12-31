@@ -5,7 +5,6 @@ import avatarImage from './assets/images/descarga.jfif'
 const user = {
   name: 'Manuel Urbano',
   imageUrl: avatarImage,
-  imageSize: 300,
 };
 
 const aboutText = {
@@ -57,10 +56,6 @@ function App() {
 							className="avatar"
 							src={user.imageUrl}
 							alt={'Foto de ' + user.name}
-							style={{
-								width: user.imageSize,
-								height: user.imageSize
-							}}
 						/>
 					</div>
 				</div>
@@ -89,7 +84,7 @@ function App() {
 					<div className="work-title">
 						<div className="work-name">Restaurante LunaDellarosa</div>
 						<p className="work-description">
-							una Dellarosa es una aplicación web desarrollada con PHP y Laravel, utilizando Bootstrap para la interfaz, centrada en la presencia digital de un restaurante italiano. El proyecto integra el desarrollo frontend y backend para ofrecer una experiencia web funcional y visualmente atractiva.
+							Luna Dellarosa es una aplicación web desarrollada con PHP y Laravel, utilizando Bootstrap para la interfaz, centrada en la presencia digital de un restaurante italiano. El proyecto integra el desarrollo frontend y backend para ofrecer una experiencia web funcional y visualmente atractiva.
 						</p>
 					</div>
 				</div>

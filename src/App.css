@@ -55,16 +55,78 @@ html {
 /*SECCIÓN PRESENTACIÓN*/
 
 .header {
-  padding-top: 16px;
-  padding-bottom: 16px;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
+
+  position: relative;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  padding-inline: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.item-contact {
+.header .item,
+.header .item-contact {
+  display: inline-block;
+  justify-self: center;
+  color: var(--text);
+  text-decoration: none;
+  transition:
+    color 0.25s ease,
+    text-shadow 0.25s ease,
+    background-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.header .item-contact {
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
   color: var(--accent-light);
+  font-weight: 600;
+}
+
+.header .item:hover,
+.header .item:focus-visible {
+  color: var(--accent-light);
+  text-shadow: 0 0 8px rgba(196, 154, 255, 0.75), 0 0 18px var(--accent-bg);
+}
+
+.header .item-contact:hover,
+.header .item-contact:focus-visible {
+  color: var(--accent-light);
+  text-shadow: 0 0 8px rgba(196, 154, 255, 0.75), 0 0 18px var(--accent-bg);
+}
+
+.header .item:focus-visible,
+.header .item-contact:focus-visible {
+  outline: 1px solid var(--accent-light);
+  outline-offset: 4px;
+}
+
+.language-toggle {
+  position: absolute;
+  top: 0;
+  right: 110px;
+  bottom: 0;
+  height: fit-content;
+  margin-block: auto;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--accent-light);
+  font: inherit;
+  font-size: 14px;
   font-weight: 700;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+@media (max-width: 700px) {
+  .language-toggle {
+    right: 60px;
+  }
 }
 
 .presentation {

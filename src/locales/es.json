@@ -1,0 +1,57 @@
+{
+  "languageSwitcher": {
+    "label": "EN",
+    "ariaLabel": "Cambiar el idioma a inglés"
+  },
+  "profile": {
+    "name": "Manuel Urbano",
+    "role": "Desarrollador Full-Stack | Desarrollador de Software",
+    "portraitAlt": "Foto de Manuel Urbano"
+  },
+  "navigation": {
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "Hola, soy Manuel",
+    "aboutButton": "Sobre mí",
+    "workButton": "Ver mis proyectos"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "content": "Soy desarrollador de software con formación en Desarrollo de Aplicaciones Web (DAW) y Campus 42. Me interesa el desarrollo web y la creación de soluciones de software, combinando diseño, funcionalidad y programación. Cuento con conocimientos de desarrollo frontend y backend, así como de programación en C, estructuras de datos y resolución de problemas. Me gusta aprender nuevas tecnologías, afrontar retos técnicos y desarrollar proyectos que me permitan seguir creciendo profesionalmente."
+  },
+  "projects": {
+    "title": "Mis proyectos",
+    "items": [
+      {
+        "name": "Minishell",
+        "description": "Minishell es una shell Unix desarrollada íntegramente en C como parte del programa de Campus 42, inspirada en el funcionamiento de Bash. Implementa ejecución de comandos, tuberías (pipes), redirecciones, variables de entorno, comandos integrados y gestión de señales y procesos."
+      },
+      {
+        "name": "Museo Arte Pictórico",
+        "description": "Museo Arte Pictórico es una aplicación web desarrollada con PHP y Laravel que permite gestionar un museo de arte, incluyendo su catálogo de obras, exposiciones y usuarios. Incorpora funcionalidades de gestión y compra de entradas, con una interfaz desarrollada mediante Bootstrap."
+      },
+      {
+        "name": "Restaurante LunaDellarosa",
+        "description": "Luna Dellarosa es una aplicación web desarrollada con PHP y Laravel, utilizando Bootstrap para la interfaz, centrada en la presencia digital de un restaurante italiano. El proyecto integra el desarrollo frontend y backend para ofrecer una experiencia web funcional y visualmente atractiva."
+      }
+    ]
+  },
+  "contact": {
+    "title": "CONTACTO",
+    "emailLabel": "Correo:",
+    "linkedinLabel": "LinkedIn:",
+    "linkedinLink": "Ver perfil en LinkedIn ↗",
+    "linkedinAriaLabel": "Ver el perfil de Manuel Urbano en LinkedIn (se abre en una pestaña nueva)"
+  },
+  "footer": {
+    "navigationLabel": "Navegación del pie de página",
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "linkedin": "LinkedIn ↗",
+    "copyright": "© {year} Manuel Urbano",
+    "backToTop": "Volver arriba ↑"
+  }
+}

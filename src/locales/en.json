@@ -1,0 +1,57 @@
+{
+  "languageSwitcher": {
+    "label": "ES",
+    "ariaLabel": "Switch language to Spanish"
+  },
+  "profile": {
+    "name": "Manuel Urbano",
+    "role": "Full-Stack Developer | Software Developer",
+    "portraitAlt": "Photo of Manuel Urbano"
+  },
+  "navigation": {
+    "about": "About me",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm Manuel",
+    "aboutButton": "About me",
+    "workButton": "View my work"
+  },
+  "about": {
+    "title": "About me",
+    "content": "I'm a software developer with training in Web Application Development (DAW) and Campus 42. I'm interested in web development and building software solutions, combining design, functionality, and programming. I have knowledge of frontend and backend development, as well as C programming, data structures, and problem-solving. I enjoy learning new technologies, taking on technical challenges, and building projects that help me grow professionally."
+  },
+  "projects": {
+    "title": "My projects",
+    "items": [
+      {
+        "name": "Minishell",
+        "description": "Minishell is a Unix shell developed entirely in C as part of the Campus 42 program, inspired by Bash. It implements command execution, pipelines, redirections, environment variables, built-in commands, and signal and process management."
+      },
+      {
+        "name": "Museo Arte Pictórico",
+        "description": "Museo Arte Pictórico is a web application built with PHP and Laravel for managing an art museum, including its catalog of artworks, exhibitions, and users. It includes management and ticket-purchasing features, with an interface built using Bootstrap."
+      },
+      {
+        "name": "Restaurante LunaDellarosa",
+        "description": "Luna Dellarosa is a web application built with PHP and Laravel, using Bootstrap for its interface and focused on the digital presence of an Italian restaurant. It combines frontend and backend development to provide a functional and visually engaging web experience."
+      }
+    ]
+  },
+  "contact": {
+    "title": "CONTACT",
+    "emailLabel": "Email:",
+    "linkedinLabel": "LinkedIn:",
+    "linkedinLink": "View LinkedIn profile ↗",
+    "linkedinAriaLabel": "View Manuel Urbano's LinkedIn profile (opens in a new tab)"
+  },
+  "footer": {
+    "navigationLabel": "Footer navigation",
+    "about": "About me",
+    "projects": "Projects",
+    "linkedin": "LinkedIn ↗",
+    "copyright": "© {year} Manuel Urbano",
+    "backToTop": "Back to top ↑"
+  }
+}

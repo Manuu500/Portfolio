@@ -203,6 +203,32 @@ button:hover {
   box-sizing: border-box;
 }
 
+.about-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.resume-link {
+  display: inline-flex;
+  margin-top: 12px;
+  color: var(--accent-light);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.resume-link:hover,
+.resume-link:focus-visible {
+  color: var(--accent-light);
+  text-shadow: 0 0 8px rgba(196, 154, 255, 0.75), 0 0 18px var(--accent-bg);
+}
+
+.resume-link:focus-visible {
+  outline: 1px solid var(--accent-light);
+  outline-offset: 4px;
+}
+
 .about-text {
   max-width: 540px;
   min-width: 0;
@@ -212,6 +238,12 @@ button:hover {
   white-space: pre-line;
   line-height: 1.8;
   margin: 0;
+}
+
+.about-highlight {
+  color: var(--accent-light);
+  font-weight: 600;
+  text-shadow: 0 0 8px var(--accent-bg);
 }
 
 @media (max-width: 700px) {
@@ -255,7 +287,8 @@ button:hover {
   width: 100%;
   max-width: 1000px;
   margin-inline: auto;
-  padding-top: 120px;
+  margin-top: clamp(170px, 8vh, 96px);
+  padding-top: 24px;
   box-sizing: border-box;
 }
 
@@ -294,6 +327,37 @@ button:hover {
   margin-bottom: 14px;
   border-radius: 999px;
   background: var(--accent);
+}
+
+.work-project-heading {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.github-project-link {
+  display: inline-flex;
+  color: var(--text);
+  transition: color 0.2s ease, filter 0.2s ease, transform 0.2s ease;
+}
+
+.github-project-link svg {
+  width: 26px;
+  height: 26px;
+}
+
+.github-project-link:hover,
+.github-project-link:focus-visible {
+  color: var(--accent-light);
+  filter: drop-shadow(0 0 8px var(--accent));
+  transform: translateY(-2px);
+}
+
+.github-project-link:focus-visible {
+  outline: 1px solid var(--accent-light);
+  outline-offset: 4px;
 }
 
 .work-description {

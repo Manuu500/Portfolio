@@ -20,21 +20,45 @@
   },
   "about": {
     "title": "Sobre mí",
-    "content": "Soy desarrollador de software con formación en Desarrollo de Aplicaciones Web (DAW) y Campus 42. Me interesa el desarrollo web y la creación de soluciones de software, combinando diseño, funcionalidad y programación. Cuento con conocimientos de desarrollo frontend y backend, así como de programación en C, estructuras de datos y resolución de problemas. Me gusta aprender nuevas tecnologías, afrontar retos técnicos y desarrollar proyectos que me permitan seguir creciendo profesionalmente."
+    "resumeLink": "Ver mi currículum ↗",
+    "content": [
+      { "text": "Soy desarrollador de software con formación en " },
+      { "text": "Desarrollo de Aplicaciones Web (DAW)", "highlight": true },
+      { "text": " y " },
+      { "text": "Campus 42", "highlight": true },
+      { "text": ". Me interesa el desarrollo web y la creación de soluciones de software, combinando diseño, funcionalidad y programación. Cuento con conocimientos de " },
+      { "text": "desarrollo frontend y backend", "highlight": true },
+      { "text": ", así como de " },
+      { "text": "programación en C", "highlight": true },
+      { "text": ", " },
+      { "text": "estructuras de datos", "highlight": true },
+      { "text": " y " },
+      { "text": "resolución de problemas", "highlight": true },
+      { "text": ". Me gusta aprender nuevas tecnologías, afrontar retos técnicos y desarrollar proyectos que me permitan seguir creciendo profesionalmente." }
+    ]
   },
   "projects": {
     "title": "Mis proyectos",
+    "githubLinkLabel": "Ver {project} en GitHub",
     "items": [
       {
         "name": "Minishell",
+        "githubUrl": "https://github.com/Manuu500/Minishell",
         "description": "Minishell es una shell Unix desarrollada íntegramente en C como parte del programa de Campus 42, inspirada en el funcionamiento de Bash. Implementa ejecución de comandos, tuberías (pipes), redirecciones, variables de entorno, comandos integrados y gestión de señales y procesos."
       },
       {
         "name": "Museo Arte Pictórico",
+        "githubUrl": "https://github.com/Manuu500/Museo_Arte_Pictonico",
         "description": "Museo Arte Pictórico es una aplicación web desarrollada con PHP y Laravel que permite gestionar un museo de arte, incluyendo su catálogo de obras, exposiciones y usuarios. Incorpora funcionalidades de gestión y compra de entradas, con una interfaz desarrollada mediante Bootstrap."
       },
       {
         "name": "Restaurante LunaDellarosa",
+        "githubUrl": "https://github.com/JuanEladio04/CSI_Restaurant",
+        "description": "Luna Dellarosa es una aplicación web desarrollada con PHP y Laravel, utilizando Bootstrap para la interfaz, centrada en la presencia digital de un restaurante italiano. El proyecto integra el desarrollo frontend y backend para ofrecer una experiencia web funcional y visualmente atractiva."
+      },
+      {
+        "name": "Push_Swap",
+        "githubUrl": "https://github.com/Manuu500/Push_swap",
         "description": "Luna Dellarosa es una aplicación web desarrollada con PHP y Laravel, utilizando Bootstrap para la interfaz, centrada en la presencia digital de un restaurante italiano. El proyecto integra el desarrollo frontend y backend para ofrecer una experiencia web funcional y visualmente atractiva."
       }
     ]

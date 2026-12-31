@@ -16,11 +16,11 @@ const aboutText = {
 function App() {
   return (
     <>
-		<main className="content">
+		<main id="top" className="content">
 			<header className="header">
-				<div className="item">Sobre mí</div>
-				<div className="item">Proyectos</div>
-				<div className="item">Contacto</div>
+				<div className="item">About me</div>
+				<div className="item">Projects</div>
+				<div className="item-contact">Contact</div>
 			</header>
 			<section className="presentation">
 				<div className='pres_content'>
@@ -75,26 +75,65 @@ function App() {
 				<h2 className='title-font'>My projects</h2>
 				<div className="work-list">
 					<div className="work-title">
-						<div className="work-name">- Minishell</div>
+						<div className="work-name">Minishell</div>
 						<p className="work-description">
 							Minishell es una shell Unix desarrollada íntegramente en C como parte del programa de Campus 42, inspirada en el funcionamiento de Bash. Implementa ejecución de comandos, tuberías (pipes), redirecciones, variables de entorno, comandos integrados y gestión de señales y procesos.
 						</p>
 					</div>
 					<div className="work-title">
-						<div className="work-name">- Museo Arte Pictórico</div>
+						<div className="work-name">Museo Arte Pictórico</div>
 						<p className="work-description">
 							Museo Arte Pictórico es una aplicación web desarrollada con PHP y Laravel que permite gestionar un museo de arte, incluyendo su catálogo de obras, exposiciones y usuarios. Incorpora funcionalidades de gestión y compra de entradas, con una interfaz desarrollada mediante Bootstrap.
 						</p>
 					</div>
 					<div className="work-title">
-						<div className="work-name">- Restaurante LunaDellarosa</div>
+						<div className="work-name">Restaurante LunaDellarosa</div>
 						<p className="work-description">
 							una Dellarosa es una aplicación web desarrollada con PHP y Laravel, utilizando Bootstrap para la interfaz, centrada en la presencia digital de un restaurante italiano. El proyecto integra el desarrollo frontend y backend para ofrecer una experiencia web funcional y visualmente atractiva.
 						</p>
 					</div>
 				</div>
 			</section>
+			<section id="contact" className='contact'>
+				<h2 style={{paddingTop: '180px'}} className='title-font'>CONTACTO</h2>
+				<div>
+					<h3 style={{paddingTop: '12px'}}>Correo:</h3>
+					<a className="contact-link" href="mailto:manuelurbano157@gmail.com">
+						manuelurbano157@gmail.com
+					</a>
+				</div>
+				<div>
+					<h3 style={{paddingTop: '12px'}}>Linkedin:</h3>
+					<a
+						className="contact-link"
+						href="https://www.linkedin.com/in/manuel-ruiz-urbano-40a9242b3/"
+						target="_blank"
+						rel="noopener noreferrer"
+						aria-label="Ver el perfil de Manuel Urbano en LinkedIn (se abre en una pestaña nueva)"
+					>
+						Ver perfil en LinkedIn ↗
+					</a>
+				</div>
+			</section>
 		</main>
+		<footer className="footer">
+			<div className="footer-content">
+				<div className="footer-intro">
+					<a className="footer-name" href="#top">Manuel Urbano</a>
+					<p>Full-Stack Developer | Software Developer</p>
+				</div>
+				<nav className="footer-links" aria-label="Navegación del pie de página">
+					<a href="#about">Sobre mí</a>
+					<a href="#work">Proyectos</a>
+					<a href="#contact">Contacto</a>
+					<a href="https://www.linkedin.com/in/manuel-ruiz-urbano-40a9242b3/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+				</nav>
+			</div>
+			<div className="footer-bottom">
+				<span>© {new Date().getFullYear()} Manuel Urbano</span>
+				<a href="#top">Volver arriba ↑</a>
+			</div>
+		</footer>
     </>
   )
 }
